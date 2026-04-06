@@ -1,0 +1,16 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# Generated database (reproduced by running data/generate.py)
+data/*.db
+
+# OS
+.DS_Store
+Thumbs.db
